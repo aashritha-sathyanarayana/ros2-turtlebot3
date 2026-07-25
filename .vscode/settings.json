@@ -1,0 +1,22 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/aditya/catkin_ws/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/aditya/catkin_ws/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ],
+    "cSpell.words": [
+        "gmapping",
+        "publsihement",
+        "Riviz",
+        "roscore",
+        "roslaunch",
+        "rosrun",
+        "rosun",
+        "Rviz",
+        "teleo",
+        "teleop"
+    ]
+}
